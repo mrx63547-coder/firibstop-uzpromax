@@ -2,13 +2,9 @@
   "source": "CISA KEV",
   "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
   "metric": "Vulnerabilities added to the catalog per day",
-  "updatedAt": "2026-12-18T22:51:15.445Z",
+  "updatedAt": "2026-12-19T02:16:30.599Z",
   "totalCatalogEntries": 1861,
   "last30Days": [
-    {
-      "date": "2026-11-19",
-      "count": 0
-    },
     {
       "date": "2026-11-20",
       "count": 4
@@ -124,6 +120,10 @@
     {
       "date": "2026-12-18",
       "count": 10
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0
     }
   ]
 }
